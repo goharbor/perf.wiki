@@ -1,8 +1,19 @@
 ## Hardware
 
-|    CPU      |    Memory   |
-| ----------- | ----------- |
+### CPU & Memory
+
+|    CPU      |    Memory   | 
+| ----------- | ----------- | 
 |    16C      |    32GB     |
+
+### Disk IO
+
+```bash
+Random Read/Write IOPS: 60.4k/55.0k. BW: 5586MiB/s / 1256MiB/s
+Average Latency (usec) Read/Write: 134.12/138.62
+Sequential Read/Write: 11.8GiB/s / 1015MiB/s
+Mixed Random Read/Write IOPS: 41.7k/13.0k
+```           
 
 ## Reports
 
