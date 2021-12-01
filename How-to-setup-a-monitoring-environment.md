@@ -180,24 +180,5 @@ After these components' container be ready, we can open the browser with `http:/
 
 
 
-# Performance Test
-
-clone
-```bash
-$ git clone https://github.com/goharbor/perf
-$ cd perf
-```
-
-prepare data
-```bash
-$ HARBOR_URL=https://admin:password@harbor.domain HARBOR_SIZE=ci go run mage.go prepare
-```
-
-run tests
-```bash
-$ HARBOR_URL=https://admin:password@harbor.domain go run mage.go
-```
-
-More details about [How to run the performance test](https://github.com/goharbor/perf/blob/main/README.md)
 
 
