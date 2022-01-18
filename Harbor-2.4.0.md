@@ -9,7 +9,7 @@
 | Artifact tags count(per artifact)  | 5  | 10  |
 | Users count  | 100  | 200  |
 | Project members count  | 10  | 20  |
-| Audit logs count  | 500000  | 800000  |
+| Audit logs count  | 500000  |  |
 
 # Environment
 
