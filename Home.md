@@ -7,3 +7,5 @@
 # Observability
 
 [How to setup a monitoring environment](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment)
+
+[How to setup a monitoring environment in k8s](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment-In-K8s)
