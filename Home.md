@@ -4,6 +4,8 @@
 
 [Harbor 2.4.0](https://github.com/goharbor/perf/wiki/Harbor-2.4.0)
 
+[Harbor 2.5.0](https://github.com/goharbor/perf/wiki/Harbor-2.5.0)
+
 # Observability
 
 [How to setup a monitoring environment](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment)
