@@ -8,6 +8,6 @@
 
 # Observability
 
-[How to setup a monitoring environment](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment)
+[How to setup a monitoring environment(docker-compose)](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment(docker-compose))
 
-[How to setup a monitoring environment in k8s](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment-In-K8s)
+[How to setup a monitoring environment(k8s)](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment(kubernetes))
