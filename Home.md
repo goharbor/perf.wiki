@@ -10,4 +10,4 @@
 
 [How to setup a monitoring environment(docker-compose)](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment(docker-compose))
 
-[How to setup a monitoring environment(k8s)](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment(kubernetes))
+[How to setup a monitoring environment(kubernetes)](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment(kubernetes))
