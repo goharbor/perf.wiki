@@ -14,6 +14,15 @@ Above are some classic user stories in the real world, but in fact it's much mor
 
 In a word, **introduce cache layer for harbor to improve performance.** By the way, the design of cache layer is around the scenario of massive pulling images with high concurrency because this case is the most common and widely. In this page, we'll not introduce too much about cache layer, but you could refer to [proposal](https://github.com/goharbor/community/pull/185) for more details.
 
-## Overall Architecture
+## Architecture
+
+![cache layer](https://user-images.githubusercontent.com/31262637/173272540-2b2d79a2-919e-4a26-a883-01b616b354d5.jpeg)
+
+**Notice: Image blob will not be cached in the harbor side, could use outside solution like `CDN` to cache them if needed.**
+
+## Comparison
+
+
+
 
 
