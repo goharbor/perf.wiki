@@ -22,6 +22,20 @@ In a word, **introduce cache layer for harbor to improve performance.** By the w
 
 ## Comparison
 
+### Environment
+| Type | Description |
+| -- | -- |
+| Hosts | 4 * AMD EPYC 7402P 24-Core Processor / 64GB |
+| Kubernetes |  1 * master , 3 * worker (v1.23.6) |
+| Harbor | https://github.com/goharbor/harbor-helm |
+| Storage | https://github.com/openebs/dynamic-nfs-provisioner |
+
+
+
+
+
+
+
 
 
 
