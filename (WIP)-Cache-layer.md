@@ -32,7 +32,7 @@ In a word, **introduce cache layer for harbor to improve performance.** By the w
 
 ### Test Scenario
 
-Pulling the manifest with high concurrency and compare three dimensions(TPS/Latency/Success Rate).
+Pulling the manifest with high concurrency and compare three dimensions(TPS/Response Time/Success Rate).
 
 Manifest: `library/alpine`
 
@@ -40,7 +40,18 @@ Benchmark Tool: https://github.com/rakyll/hey
 
 Example Script: `hey -c 500 -z 10s -H "Authorization: YWRtaW46SGFyYm9yMTIzNDU=" https://harbor.domain/v2/library/alpine/manifests/sha256:4ff3ca91275773af45cb4b0834e12b7eb47d1c18f770a0b151381cd227f4c253`
 
+### TPS
 
+![cache-tps](https://user-images.githubusercontent.com/31262637/174532928-2d1ef287-937d-403d-9982-10920d8d0baa.png)
+
+### Response Time
+
+![cache-rpt](https://user-images.githubusercontent.com/31262637/174532963-530a4ed9-2d7f-49c0-b9ff-dceaf88f1b65.png)
+
+
+### Success Rate
+
+![cache-rate](https://user-images.githubusercontent.com/31262637/174533007-379a924b-861a-4a12-8077-7e0692ff0dbd.png)
 
 
 
