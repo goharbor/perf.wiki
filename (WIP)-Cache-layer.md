@@ -32,7 +32,7 @@ In a word, **introduce cache layer for harbor to improve performance.** By the w
 
 ### Test Scenario
 
-Pulling the manifest with high concurrency and compare three dimensions(TPS/Response Time/Success Rate).
+Pulling the manifest with high concurrency and compare results from three dimensions(TPS/Response Time/Success Rate).
 
 Manifest: `library/alpine`
 
