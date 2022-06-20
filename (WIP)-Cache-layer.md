@@ -27,13 +27,18 @@ In a word, **introduce cache layer for harbor to improve performance.** By the w
 | -- | -- |
 | Hosts | 4 * AMD EPYC 7402P 24-Core Processor / 64GB |
 | Kubernetes |  1 * master , 3 * worker (v1.23.6) |
-| Harbor | https://github.com/goharbor/harbor-helm |
+| Harbor | https://github.com/goharbor/harbor-helm (standard deploy) |
 | Storage | https://github.com/openebs/dynamic-nfs-provisioner |
 
+### Test Scenario
 
+Pulling the manifest with high concurrency and compare three dimensions(TPS/Latency/Success Rate).
 
+Manifest: `library/alpine`
 
+Benchmark Tool: https://github.com/rakyll/hey
 
+Example Script: `hey -c 500 -z 10s -H "Authorization: YWRtaW46SGFyYm9yMTIzNDU=" https://harbor.domain/v2/library/alpine/manifests/sha256:4ff3ca91275773af45cb4b0834e12b7eb47d1c18f770a0b151381cd227f4c253`
 
 
 
