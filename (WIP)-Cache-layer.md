@@ -52,7 +52,8 @@ Example Script: `hey -c 500 -z 10s -H "Authorization: YWRtaW46SGFyYm9yMTIzNDU=" 
 
 ### Success Rate
 
-![success](https://user-images.githubusercontent.com/31262637/176852066-574e8d0e-d298-4f0c-8a35-f6465d5da558.jpeg)
+![cache-rate](https://user-images.githubusercontent.com/31262637/176852781-ef6ac296-42bd-4edb-ab85-48d13effaa11.png)
+
 
 
 
