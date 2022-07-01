@@ -42,16 +42,18 @@ Example Script: `hey -c 500 -z 10s -H "Authorization: YWRtaW46SGFyYm9yMTIzNDU=" 
 
 ### TPS
 
-![cache-tps](https://user-images.githubusercontent.com/31262637/174532928-2d1ef287-937d-403d-9982-10920d8d0baa.png)
+![tps](https://user-images.githubusercontent.com/31262637/176851980-bd8b655d-1e3c-4308-b9a5-8bc4680f3c24.jpeg)
+
 
 ### Response Time
 
-![cache-rpt](https://user-images.githubusercontent.com/31262637/174532963-530a4ed9-2d7f-49c0-b9ff-dceaf88f1b65.png)
+![rt](https://user-images.githubusercontent.com/31262637/176852035-e2dad9ff-714e-4bc6-a8a2-67db8487ee7b.jpeg)
 
 
 ### Success Rate
 
-![cache-rate](https://user-images.githubusercontent.com/31262637/174533007-379a924b-861a-4a12-8077-7e0692ff0dbd.png)
+![success](https://user-images.githubusercontent.com/31262637/176852066-574e8d0e-d298-4f0c-8a35-f6465d5da558.jpeg)
+
 
 
 
