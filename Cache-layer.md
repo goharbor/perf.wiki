@@ -1,0 +1,70 @@
+# Background
+
+Cloud-native technologies represented by Kubernetes have become the core driving force of enterprises' digital transformation and business amplifiers. As one of the cornerstone technologies of the cloud-native ecosystem, Harbor plays an extremely important role in supporting flexible image distribution. With more and more applications and CI/CD pipelines being implemented, Harbor needs to be able to handle thousands or more requests at one time. With the increasing demand, the Harbor team has started making performance improvements to handle high request scenarios. This includes the Harbor Cache Layer which was introduced in Harbor v2.6.
+
+# User Story
+
+Some typical user stories for Harbor include:
+* As a developer/tester, I want to pull/push my business application to a registry for feature testing or bug validation.
+* As an operator, I want to maintain the registry by executing some daily scan/replication/retention/gc... jobs.
+* As a user, I want to deploy my applications by pulling images from the registry.
+
+While seemingly straightforward, these scenarios can lead to the need for a highly available and performant registry as the Harbor's integration points and user base grows, data requests are made transiently or periodically. In summary, it's hard to evaluate the concurrency requests from the outside, so Harbor needs some adaptive and advanced modules to help to improve its performance in high utilization scenarios.
+
+# Design
+
+This evaluation of Harbor's use cases, lead to the design and development of a cache layer for Harbor to improve performance. The design of the cache layer centers around the the most common and widely used scenario of massive image pull requests with high concurrency. In this page, we'll not introduce too much about cache layer, but you could refer to [proposal](https://github.com/goharbor/community/blob/main/proposals/cache-layer.md) for more details.
+
+
+## Architecture
+
+![cache layer](https://user-images.githubusercontent.com/31262637/173272540-2b2d79a2-919e-4a26-a883-01b616b354d5.jpeg)
+
+**Notice: Image blob will not be cached in the harbor side, could use outside solution like `CDN` to cache them if needed.**
+
+When a user makes a request to Harbor core 
+1. Harbor will check the Redis cache for the requested resource. If the requested Harbor resource is found in the cache, then Harbor will return the request will the cached resource.
+2. If the requested Harbor resource is not in the cache, Harbor will initiate its normal retrieval process, either by retrieving the Harbor resource from the Harbor database, if a artifact, project, project_metadata, or repository is requested, or the Harbor distribution, if a manifest is requested. 
+3. The Harbor resource is then written back to the Redis cache for future requests, and the requested resource is returned to the user. 
+
+The cache layer is disabled by default on Harbor instances, and must be enabled as a harbor.yml configuration setting for your Harbor instance. The cache layer expiration window can also be configured in the harbor.yml file, the default is 24 hours. See Harbor's documentation on how to [Configure the Harbor YML File](https://goharbor.io/docs/latest/install-config/configure-yml-file/).
+
+## Comparison
+
+### Environment
+| Type | Description |
+| -- | -- |
+| Hosts | 4 * AMD EPYC 7402P 24-Core Processor / 64GB |
+| Kubernetes |  1 * master , 3 * worker (v1.23.6) |
+| Harbor | https://github.com/goharbor/harbor-helm (standard deploy) |
+| Storage | https://github.com/openebs/dynamic-nfs-provisioner |
+
+### Test Scenario
+
+Pulling the manifest with high concurrency and compare results from three dimensions(TPS/Response Time/Success Rate).
+
+Manifest: `library/alpine`
+
+Benchmark Tool: https://github.com/rakyll/hey
+
+Example Script: `hey -c 500 -z 10s -H "Authorization: YWRtaW46SGFyYm9yMTIzNDU=" https://harbor.domain/v2/library/alpine/manifests/sha256:4ff3ca91275773af45cb4b0834e12b7eb47d1c18f770a0b151381cd227f4c253`
+
+### TPS
+
+![tps](https://user-images.githubusercontent.com/31262637/176851980-bd8b655d-1e3c-4308-b9a5-8bc4680f3c24.jpeg)
+
+
+### Response Time
+
+![rt](https://user-images.githubusercontent.com/31262637/176852035-e2dad9ff-714e-4bc6-a8a2-67db8487ee7b.jpeg)
+
+
+### Success Rate
+
+![cache-rate](https://user-images.githubusercontent.com/31262637/176852781-ef6ac296-42bd-4edb-ab85-48d13effaa11.png)
+
+
+
+
+
+
