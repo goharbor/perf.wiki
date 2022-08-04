@@ -20,7 +20,7 @@ This evaluation of Harbor's use cases, lead to the design and development of a c
 
 ![cache layer](https://user-images.githubusercontent.com/31262637/173272540-2b2d79a2-919e-4a26-a883-01b616b354d5.jpeg)
 
-**Notice: Image blob will not be cached in the harbor side, could use outside solution like `CDN` to cache them if needed.**
+**Note: Image blobs will not be cached in the harbor side, could use outside solution like `CDN` to cache them if needed.**
 
 When a user makes a request to Harbor core 
 1. Harbor will check the Redis cache for the requested resource. If the requested Harbor resource is found in the cache, then Harbor will return the request will the cached resource.
