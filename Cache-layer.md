@@ -29,6 +29,10 @@ When a user makes a request to Harbor core
 
 The cache layer is disabled by default on Harbor instances, and must be enabled as a harbor.yml configuration setting for your Harbor instance. The cache layer expiration window can also be configured in the harbor.yml file, the default is 24 hours. See Harbor's documentation on how to [Configure the Harbor YML File](https://goharbor.io/docs/latest/install-config/configure-yml-file/).
 
+**NOTICE**
+
+If you are deploying Harbor in HA mode, make sure that all the harbor instances have the same behavior, all with caching enabled or disabled, otherwise it can lead to potential data inconsistency.
+
 ## Comparison
 
 ### Environment
