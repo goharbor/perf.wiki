@@ -85,8 +85,9 @@ Benchmark with 5000 concurrency in 10 minutes durations, first 5 minutes cache w
 
 #### Core CPU Usage
 
-<img width="1004" alt="image" src="https://user-images.githubusercontent.com/31262637/183013720-4b5c32df-59e5-4e3e-b006-44ee5b059090.png">
-<img width="917" alt="image" src="https://user-images.githubusercontent.com/31262637/183013873-dd658941-a2de-4466-954c-e93aaa8665f9.png">
+<img width="1024" alt="image" src="https://user-images.githubusercontent.com/31262637/183014137-30c7c02f-f4e1-44bd-906b-01be554b737c.png">
+<img width="1739" alt="image" src="https://user-images.githubusercontent.com/31262637/183014301-05a4575e-03ca-45e5-bc60-5c93815be574.png">
+
 
 
 
