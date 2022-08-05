@@ -67,6 +67,15 @@ Example Script: `hey -c 500 -z 10s -H "Authorization: YWRtaW46SGFyYm9yMTIzNDU=" 
 
 ![cache-rate](https://user-images.githubusercontent.com/31262637/176852781-ef6ac296-42bd-4edb-ab85-48d13effaa11.png)
 
+### Metrics
+
+Benchmark with 5000 concurrency in 10 minutes durations, first 5 minutes cache was disabled and enable cache for last 5 minutes.
+
+#### Database Active Connections
+
+<img width="1866" alt="image" src="https://user-images.githubusercontent.com/31262637/183011715-e0eafe59-19e2-4176-81a5-36c4abef18ac.png">
+
+
 
 
 
