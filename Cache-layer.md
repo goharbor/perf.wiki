@@ -75,6 +75,20 @@ Benchmark with 5000 concurrency in 10 minutes durations, first 5 minutes cache w
 
 <img width="1866" alt="image" src="https://user-images.githubusercontent.com/31262637/183011715-e0eafe59-19e2-4176-81a5-36c4abef18ac.png">
 
+#### Database CPU Usage
+
+<img width="1610" alt="image" src="https://user-images.githubusercontent.com/31262637/183013098-9b4d20dc-8a6f-4e80-bc7f-0cf36f30c3dc.png">
+
+#### Registry CPU Usage
+
+<img width="1711" alt="image" src="https://user-images.githubusercontent.com/31262637/183013550-18fda880-b22b-42b0-9db2-18c4e4976777.png">
+
+#### Core CPU Usage
+
+<img width="1004" alt="image" src="https://user-images.githubusercontent.com/31262637/183013720-4b5c32df-59e5-4e3e-b006-44ee5b059090.png">
+<img width="917" alt="image" src="https://user-images.githubusercontent.com/31262637/183013873-dd658941-a2de-4466-954c-e93aaa8665f9.png">
+
+
 
 
 
