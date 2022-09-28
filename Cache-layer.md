@@ -57,14 +57,19 @@ Example Script: `hey -c 500 -z 10s -H "Authorization: YWRtaW46SGFyYm9yMTIzNDU=" 
 
 ![rt](https://user-images.githubusercontent.com/31262637/176852035-e2dad9ff-714e-4bc6-a8a2-67db8487ee7b.jpeg)
 
+Above diagram is the comparison of API response time, the blue bar represents cache-disabled, the green bar represents cache-enabled, and the x-axis is the number of the concurrent, from one thousand to twenty thousands, the y-axis is the time of response, the time unit is seconds. For example, when the concurrent is 1000, not enable cache needs about 9 seconds, but after enable cache, the time is only less than half second, the effect is very obvious, we can see from the diagram when the concurrency less than eight thousands, cache enable can improve about 10-30 times, and when the concurrency over than eight thousands, the improvement can be 3-10 times. 
+
 ### TPS
 
 ![tps](https://user-images.githubusercontent.com/31262637/176851980-bd8b655d-1e3c-4308-b9a5-8bc4680f3c24.jpeg)
 
+The TPS means the transaction every second, this metric represents the number of requests that harbor can handle every second. In the different concurrency, if not enable cache, harbor can only handle about six hundreds requests every second, but if enable cache, harbor can process over 4 thousands requests, the improvement is about 7 times. 
 
 ### Success Rate
 
 ![cache-rate](https://user-images.githubusercontent.com/31262637/176852781-ef6ac296-42bd-4edb-ab85-48d13effaa11.png)
+
+This success rate metric reflects the availability of harbor, it’s very valuable, from the chart we can see if not enable cache, the success rate will continue to decrease when the concurrency over than 8 thousands, but if enable cache, even with the 20 thousands concurrency, harbor can still handle all these requests successfully but in the same condition, not enable cache will have over half failed requests because the success rate is only 38 percent. This result can also reflect the first two diagrams, the response time and TPS seems to be better in the 20 thousands concurrency, but that not the truth, because the mass failed requests improved the average.
 
 ### Metrics
 
