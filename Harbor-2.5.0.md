@@ -5,7 +5,7 @@
 | Projects count  |  100 | 200  |
 | Repositories count(per project)  | 100  | 200  |
 | Artifacts count(per repository)  |  10 | 20  |
-| Artifact vulnerabilities(per artifact)  | 100  | 200  |
+| Artifacts total  | 100000  | 800000  |
 | Artifact tags count(per artifact)  | 5  | 10  |
 | Users count  | 100  | 200  |
 | Project members count  | 10  | 20  |
