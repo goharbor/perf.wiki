@@ -16,3 +16,5 @@ Apply the environment variable `QUOTA_UPDATE_PROVIDER` to the following options,
 **NOTICE**
 
 If you have multiple core instances, please make sure the configuration is consistent, both use DB to update quota or both use Redis to update, otherwise, it may result in inconsistent data, leading to incorrect quota usage.
+
+# Comparison
