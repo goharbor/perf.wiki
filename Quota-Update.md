@@ -19,7 +19,7 @@ If you have multiple core instances, please make sure the configuration is consi
 
 # Comparison
 
-Benchmark scenario is pushing a total of 5000 artifacts to the same project at 500 concurrence.
+Benchmark scenario is pushing a total of 5000 artifacts to the same project at 500 concurrence. (Harbor deployed by docker-compose in 16 CPU cores and 16G MEM VM)
 
 > script reference: https://github.com/goharbor/perf/blob/main/scripts/test/push-artifacts-to-same-project.js
 
