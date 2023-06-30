@@ -31,7 +31,7 @@ update quota by DB
 update quota by Redis
 <img width="1832" alt="iShot_2023-06-30_10 43 11" src="https://github.com/goharbor/perf/assets/31262637/2b33ee0a-c014-43ed-b278-f8006a5354d0">
 
-The average db connections less than 50 after updating quota via Redis, the spike in the beginning is that no data in cache,  
+The average db connections was less than 25 after updating quota via Redis. This is a very important enhancement, as long periods of high db connection usage may cause other requests from harbor to become unavailable.
 
 ### Core resource usage
 
@@ -41,6 +41,8 @@ update quota by DB
 update quota by Redis
 <img width="1591" alt="iShot_2023-06-29_17 25 14" src="https://github.com/goharbor/perf/assets/31262637/74f5405e-0c03-4859-be1c-cf9e1942db01">
 
+Switching to Redis and seeing a several-fold increase in CPU usage for core is reasonable. This is because the throughput has increased, resulting in handling more requests per second, which in turn consumes more resources for token parsing. It does not incur any additional costs.
+
 ### DB resource usage
 
 update quota by DB
@@ -48,6 +50,8 @@ update quota by DB
 
 update quota by Redis
 <img width="1569" alt="iShot_2023-06-30_10 42 37" src="https://github.com/goharbor/perf/assets/31262637/b61de38a-6c43-4594-8e36-f1e927d85b4a">
+
+The resources occupied by DB do not show significant differences, but the overall time consumption is reduced after using Redis.
 
 ### Redis resource usage
 
@@ -57,10 +61,16 @@ update quota by DB
 update quota by Redis
 <img width="1591" alt="iShot_2023-06-29_17 25 39" src="https://github.com/goharbor/perf/assets/31262637/885eb31b-ca27-488e-ac0b-dfa72e827b78">
 
+Obviously, after updating the quota with Redis, it will require more resources, which is also expected.
+
 ### Response time
 <img width="897" alt="iShot_2023-06-29_17 55 11" src="https://github.com/goharbor/perf/assets/31262637/50096bba-0c87-46e4-906d-c3c7652c8c6f">
 
+After using Redis, the response time of requests from different dimensions has shown significant improvement, ranging from several times to tens of times faster.
+
 ### TPS
 <img width="899" alt="iShot_2023-06-29_17 58 00" src="https://github.com/goharbor/perf/assets/31262637/4a703516-4d99-4178-bb2a-3f417b8022ba">
+
+The throughput that can be processed per second has increased by more than 4 times after switching to Redis.
 
 
