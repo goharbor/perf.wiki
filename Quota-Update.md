@@ -29,7 +29,9 @@ update quota by DB
 <img width="1833" alt="iShot_2023-06-29_17 34 52" src="https://github.com/goharbor/perf/assets/31262637/b0f8482f-94f5-457e-98ce-cfcc9b8fb0d9">
 
 update quota by Redis
-<img width="1831" alt="iShot_2023-06-29_17 26 51" src="https://github.com/goharbor/perf/assets/31262637/5837be88-bec5-4ef4-9213-7d4f9e17b23a">
+<img width="1832" alt="iShot_2023-06-30_10 43 11" src="https://github.com/goharbor/perf/assets/31262637/2b33ee0a-c014-43ed-b278-f8006a5354d0">
+
+The average db connections less than 50 after updating quota via Redis, the spike in the beginning is that no data in cache,  
 
 ### Core resource usage
 
@@ -45,7 +47,7 @@ update quota by DB
 <img width="1572" alt="iShot_2023-06-29_17 33 51" src="https://github.com/goharbor/perf/assets/31262637/97705411-6b68-41eb-b664-13be1893a312">
 
 update quota by Redis
-<img width="1581" alt="iShot_2023-06-29_17 25 28" src="https://github.com/goharbor/perf/assets/31262637/e80f49af-fd89-4b17-b14a-0b49d69b2208">
+<img width="1569" alt="iShot_2023-06-30_10 42 37" src="https://github.com/goharbor/perf/assets/31262637/b61de38a-6c43-4594-8e36-f1e927d85b4a">
 
 ### Redis resource usage
 
