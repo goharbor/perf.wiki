@@ -10,8 +10,8 @@ In the v2.9, harbor introduces the quota update by redis to resolve the issue. T
 
 Apply the environment variable `QUOTA_UPDATE_PROVIDER` to the following options, or not set for default behavior(update quota by DB).
 
-- QUOTA_UPDATE_PROVIDER="Redis"
-- QUOTA_UPDATE_PROVIDER="DB" (by default)
+- QUOTA_UPDATE_PROVIDER="redis"
+- QUOTA_UPDATE_PROVIDER="db" (by default)
 
 **NOTICE**
 
