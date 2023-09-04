@@ -12,6 +12,8 @@
 
 [Harbor 2.8.0](https://github.com/goharbor/perf/wiki/Harbor-2.8.0)
 
+[Harbor 2.9.0](https://github.com/goharbor/perf/wiki/Harbor-2.9.0)
+
 # Observability
 
 [How to setup a monitoring environment (docker-compose)](https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment(docker-compose))
