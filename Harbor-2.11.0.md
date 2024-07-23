@@ -86,5 +86,3 @@ _Concurrency 500_
 
 ## Attachments
 
-- [v2.10.0-small.zip](https://github.com/goharbor/perf/files/13816408/v2.10.0-small.zip)
-- [v2.10.0-medium.zip](https://github.com/goharbor/perf/files/13816409/v2.10.0-medium.zip)
