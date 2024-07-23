@@ -86,3 +86,5 @@ _Concurrency 500_
 
 ## Attachments
 
+- [v2.11.0-small.zip](https://github.com/user-attachments/files/16344934/v2.11.0-small.zip)
+- [v2.11.0-medium.zip](https://github.com/user-attachments/files/16344937/v2.11.0-medium.zip)
