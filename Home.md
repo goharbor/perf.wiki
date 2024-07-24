@@ -16,7 +16,6 @@
 
 [Harbor 2.10.0](https://github.com/goharbor/perf/wiki/Harbor-2.10.0)
 
-[Harbor 2.11.0](https://github.com/goharbor/perf/wiki/Harbor-2.11.0)
 
 # Observability
 
