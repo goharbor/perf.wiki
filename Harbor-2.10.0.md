@@ -31,26 +31,26 @@ _Concurrency 500_
 
 | API | Avg | Min | Med | Max | P(90) | P(95) | Success Rate | Iterations Rate |
 |-----|-----|-----|-----|-----|-------|-------|--------------|-----------------|
-| get-artifact-by-digest | 83.98ms | 5.43ms | 57.89ms | 199.39ms | 177.2ms | 186.65ms | 100% | 377.06/s |
-| get-artifact-by-tag | 119.16ms | 4.6ms | 85.46ms | 302.79ms | 279.67ms | 291.52ms | 100% | 2893.72/s |
-| get-catalog | 1.4s | 174.24ms | 1.16s | 3.37s | 3.01s | 3.26s | 100% | 295.27/s |
-| get-project | 106.76ms | 5.93ms | 104.01ms | 280.3ms | 234.03ms | 253.49ms | 100% | 3298.87/s |
-| get-repository | 115.95ms | 8.52ms | 114.18ms | 302.64ms | 257.49ms | 285.32ms | 100% | 2984.96/s |
-| get-v2 | 54.72ms | 1.93ms | 43.86ms | 168.39ms | 119.52ms | 157.68ms | 100% | 5913.50/s |
-| list-artifact-tags | 109.66ms | 8.17ms | 69.57ms | 291.79ms | 248.03ms | 276.6ms | 100% | 3406.26/s |
-| list-artifacts | 481.66ms | 129.33ms | 472.86ms | 1s | 639.72ms | 685.94ms | 100% | 943.33/s |
-| list-audit-logs | 1.85s | 43.06ms | 1.54s | 4.38s | 3.92s | 4.14s | 100% | 225.14/s |
-| list-project-logs | 111.78ms | 7.3ms | 109.09ms | 285.33ms | 245.67ms | 261.96ms | 100% | 3405.58/s |
-| list-project-members | 78.46ms | 5.67ms | 47.56ms | 189.04ms | 175.18ms | 178.31ms | 100% | 5196.08/s |
-| list-projects | 402.06ms | 18.95ms | 362.21ms | 925.82ms | 726.85ms | 799.02ms | 100% | 1044.85/s |
-| list-quotas | 311.78ms | 176.14ms | 270.98ms | 427.81ms | 419.16ms | 422.39ms | 100% | 1376.18/s |
-| list-repositories | 151.36ms | 12.96ms | 125.92ms | 401.07ms | 352.94ms | 381.56ms | 100% | 2471.50/s |
-| list-users | 56.57ms | 4.18ms | 40.35ms | 155.68ms | 117.35ms | 123.65ms | 100% | 5937.48/s |
-| pull-artifacts-from-different-projects | 3.32s | 505.45ms | 3s | 8.16s | 6.16s | 6.89s | 100% | 18.92/s |
-| pull-artifacts-from-same-project | 29.34s | 301.41ms | 26.22s | 76.17s | 62.09s | 68.84s | 100% | 13.03/s |
-| push-artifacts-to-different-projects | 6s | 898.16ms | 5.51s | 13.75s | 10.26s | 11.58s | 100% | 16.99/s |
-| push-artifacts-to-same-projects | 86.56s | 2.8s | 76.59s | 226.39s | 169.75s | 190.25s | 100% | 4.06/s |
-| search-users | 70.21ms | 3.99ms | 49.74ms | 174.18ms | 148.12ms | 155.74ms | 100% | 5548.97/s |
+| get-artifact-by-digest | 66.24ms | 10.16ms | 39.08ms | 157.48ms | 141.65ms | 145.7ms | 100% | 2978.20/s |
+| get-artifact-by-tag | 63.63ms | 8.15ms | 45.64ms | 216.01ms | 137.87ms | 145.15ms | 100% | 2783.76/s |
+| get-catalog | 1.46s | 170.27ms | 1.04s | 3.5s | 3.17s | 3.41s | 100% | 284.71/s |
+| get-project | 109.63ms | 8.36ms | 87.15ms | 306.8ms | 232.66ms | 277.32ms | 100% | 3046.40/s |
+| get-repository | 68.94ms | 4.03ms | 52.53ms | 150.41ms | 145.14ms | 147.79ms | 100% | 5268.85/s |
+| get-v2 | 50.72ms | 1.94ms | 26.11ms | 178.59ms | 136.54ms | 150.48ms | 100% | 5530.60/s |
+| list-artifact-tags | 131.24ms | 11.72ms | 126.85ms | 392.39ms | 265.42ms | 309.86ms | 100% | 2499.25/s |
+| list-artifacts | 907.07ms | 290.71ms | 930.59ms | 1.76s | 1.25s | 1.28s | 100% | 512.60/s |
+| list-audit-logs | 68.47ms | 10.33ms | 38.34ms | 146.05ms | 137.78ms | 141.63ms | 100% | 6180.82/s |
+| list-project-logs | 62.84ms | 3.97ms | 37.47ms | 147.61ms | 135.71ms | 138.48ms | 100% | 6648.78/s |
+| list-project-members | 72.53ms | 5.15ms | 45.25ms | 168.12ms | 146.15ms | 150.15ms | 100% | 5608.63/s |
+| list-projects | 411.68ms | 26.73ms | 222.14ms | 1.07s | 943.84ms | 1.02s | 100% | 907.33/s |
+| list-quotas | 303.26ms | 178.44ms | 284.34ms | 417.55ms | 380.98ms | 393.69ms | 100% | 1359.95/s |
+| list-repositories | 177.48ms | 10.86ms | 135.78ms | 485.38ms | 437.57ms | 462.84ms | 100% | 2043.91/s |
+| list-users | 67.02ms | 9.54ms | 36.57ms | 145.23ms | 139.75ms | 141.93ms | 100% | 6124.62/s |
+| pull-artifacts-from-different-projects | 3.41s | 341.61ms | 3.03s | 9.35s | 6.22s | 7.19s | 100% | 18.16/s |
+| pull-artifacts-from-same-project | 30.1s | 311.68ms | 26.47s | 77.97s | 63.67s | 70.83s | 100% | 12.73/s |
+| push-artifacts-to-different-projects | 6.37s | 1.12s | 5.6s | 12.93s | 10.57s | 11.2s | 100% | 14.97/s |
+| push-artifacts-to-same-projects | 34.03s | 5.5s | 31.39s | 71.84s | 56.92s | 65.43s | 100% | 7.95/s |
+| search-users | 78.09ms | 11.26ms | 51.08ms | 163.84ms | 156.11ms | 159.62ms | 100% | 5820.58/s |
 
 
 
@@ -63,32 +63,33 @@ _Concurrency 500_
 
 | API | Avg | Min | Med | Max | P(90) | P(95) | Success Rate | Iterations Rate |
 |-----|-----|-----|-----|-----|-------|-------|--------------|-----------------|
-| get-artifact-by-digest | 87.52ms | 4.47ms | 50.79ms | 196.48ms | 178.43ms | 184.76ms | 100% | 322.28/s |
-| get-artifact-by-tag | 118.57ms | 4.92ms | 107.68ms | 311.44ms | 283.07ms | 298.47ms | 100% | 2769.49/s |
-| get-catalog | 22s | 16.7s | 21.48s | 29.24s | 24.33s | 24.46s | 100% | 21.73/s |
-| get-project | 142.76ms | 10.38ms | 136.14ms | 379.81ms | 309.41ms | 345.7ms | 100% | 2431.10/s |
-| get-repository | 67.86ms | 3.63ms | 15.78ms | 181.82ms | 162.3ms | 167.33ms | 100% | 4246.98/s |
-| get-v2 | 42.62ms | 1.31ms | 22.88ms | 150.35ms | 125.35ms | 138.2ms | 100% | 6629.68/s |
-| list-artifact-tags | 154.86ms | 11.9ms | 105.65ms | 385.3ms | 363.27ms | 374.41ms | 100% | 2581.19/s |
-| list-artifacts | 1.55s | 348.63ms | 1.57s | 2.86s | 2.52s | 2.55s | 100% | 310.80/s |
-| list-audit-logs | 252.64s | 6.58s | 227.95s | 627.6s | 530.35s | 563.65s | 100% | 1.37/s |
-| list-project-logs | 956.78ms | 326.64ms | 895.98ms | 1.66s | 1.55s | 1.58s | 100% | 464.94/s |
-| list-project-members | 135.33ms | 8.22ms | 148.34ms | 364.98ms | 207.74ms | 254.34ms | 100% | 2643.89/s |
-| list-projects | 1.03s | 125.75ms | 946.98ms | 2.36s | 1.65s | 1.89s | 100% | 409.94/s |
-| list-quotas | 381ms | 97.62ms | 330.12ms | 575.89ms | 510.31ms | 539.5ms | 100% | 1089.31/s |
-| list-repositories | 357.02ms | 23.95ms | 402.6ms | 802.8ms | 623.91ms | 676.58ms | 100% | 1226.99/s |
-| list-users | 77.31ms | 3.9ms | 42.03ms | 188.45ms | 165.36ms | 169.13ms | 100% | 4946.22/s |
-| pull-artifacts-from-different-projects | 3.27s | 313.29ms | 2.88s | 8.57s | 5.89s | 6.71s | 100% | 8.77/s |
-| pull-artifacts-from-same-project | 29.59s | 526.12ms | 26.35s | 76.08s | 62.28s | 69.45s | 100% | 13.00/s |
-| push-artifacts-to-different-projects | 12.58s | 3.37s | 12.12s | 27.38s | 18.61s | 21.75s | 100% | 8.95/s |
-| push-artifacts-to-same-projects | 93.17s | 3.07s | 83.9s | 240.44s | 178.31s | 204.5s | 100% | 3.03/s |
-| search-users | 70.23ms | 4.11ms | 61.34ms | 182.82ms | 129.59ms | 134.73ms | 100% | 5253.25/s |
+| get-artifact-by-digest | 95.3ms | 13.84ms | 64.43ms | 200.69ms | 191.74ms | 195.2ms | 100% | 2707.28/s |
+| get-artifact-by-tag | 118.44ms | 4.65ms | 107.35ms | 352.66ms | 288.9ms | 321.98ms | 100% | 2223.48/s |
+| get-catalog | 22.46s | 5.85s | 21.78s | 26.81s | 26.5s | 26.68s | 100% | 20.78/s |
+| get-project | 206.7ms | 12.45ms | 124.75ms | 721.16ms | 474.83ms | 520.45ms | 100% | 1306.19/s |
+| get-repository | 86.58ms | 13.45ms | 57.62ms | 184.5ms | 169.8ms | 176.04ms | 100% | 4012.52/s |
+| get-v2 | 62.34ms | 13.65ms | 51.82ms | 196.16ms | 112.78ms | 116.56ms | 100% | 4997.92/s |
+| list-artifact-tags | 175.34ms | 18.51ms | 152.8ms | 434.63ms | 390.69ms | 413.83ms | 100% | 2208.67/s |
+| list-artifacts | 1.67s | 407.57ms | 1.79s | 2.8s | 2.44s | 2.49s | 100% | 276.27/s |
+| list-audit-logs | 64.33ms | 3.04ms | 43.78ms | 147.13ms | 137.75ms | 140.47ms | 100% | 6229.00/s |
+| list-project-logs | 86.62ms | 5.89ms | 90.27ms | 255.28ms | 164.97ms | 179.39ms | 100% | 3787.91/s |
+| list-project-members | 70.8ms | 5.89ms | 47.74ms | 182.8ms | 145.77ms | 150.06ms | 100% | 5373.72/s |
+| list-projects | 913.18ms | 23.68ms | 903.18ms | 2.29s | 1.54s | 1.72s | 100% | 420.47/s |
+| list-quotas | 306.73ms | 88.02ms | 281.5ms | 417.36ms | 397.88ms | 413.28ms | 100% | 1376.23/s |
+| list-repositories | 267.12ms | 20.98ms | 168.35ms | 707.32ms | 665.42ms | 688.61ms | 100% | 1406.79/s |
+| list-users | 65.46ms | 3.32ms | 37.12ms | 144.56ms | 135.61ms | 139.01ms | 100% | 6399.15/s |
+| pull-artifacts-from-different-projects | 3.36s | 392.97ms | 3.04s | 9.22s | 5.99s | 6.84s | 100% | 7.56/s |
+| pull-artifacts-from-same-project | 31.76s | 303.34ms | 28.92s | 82.99s | 66.77s | 74.15s | 100% | 11.96/s |
+| push-artifacts-to-different-projects | 12.85s | 6.23s | 12.31s | 24.42s | 18.13s | 18.54s | 100% | 7.89/s |
+| push-artifacts-to-same-projects | 36.12s | 6.6s | 33.24s | 78.37s | 57.77s | 66.61s | 100% | 5.55/s |
+| search-users | 67.96ms | 3.67ms | 32.2ms | 311.37ms | 141.13ms | 144.91ms | 100% | 3159.38/s |
 
 
 ## Attachments
 
-- [v2.10.0-small.zip](https://github.com/goharbor/perf/files/13816408/v2.10.0-small.zip)
-- [v2.10.0-medium.zip](https://github.com/goharbor/perf/files/13816409/v2.10.0-medium.zip)
+- [v2.13.0-small.zip](https://github.com/user-attachments/files/19776913/v2.13.0-small.zip)
+- [v2.13.0-medium.zip](https://github.com/user-attachments/files/19776922/v2.13.0-medium.zip)
+
 
 
 
