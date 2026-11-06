@@ -15,10 +15,10 @@
 
 | Type | Description |
 | -- | -- |
-| Hosts | 4 * AMD EPYC 7402P 24-Core Processor / 64GB |
-| Kubernetes |  1 * master , 3 * worker (v1.23.6) |
+| Hosts | m8a.4xlarge in AWS |
+| Kubernetes |  1 * master , 3 * worker (v1.37) |
 | Harbor | https://github.com/goharbor/harbor-helm (standard deploy) |
-| Storage | https://github.com/openebs/dynamic-nfs-provisioner |
+| Storage | AWS EBS|
 
 # Report
 
