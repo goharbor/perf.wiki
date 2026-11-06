@@ -15,7 +15,7 @@
 
 | Type | Description |
 | -- | -- |
-| Hosts | m8a.4xlarge worker nodes in AWS |
+| Hosts | m8a.4xlarge (worker nodes in AWS) |
 | Kubernetes |  1 * master , 3 * worker (v1.37) |
 | Harbor | https://github.com/goharbor/harbor-helm (standard deploy) |
 | Storage | AWS EBS|
