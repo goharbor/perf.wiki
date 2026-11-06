@@ -89,7 +89,8 @@ _Concurrency 500_
 
 ## Attachments
 
-
+* [harbor-v2.14.4-small.zip](https://github.com/user-attachments/files/34472429/harbor-v2.14.4-small.zip)
+* [harbor-v2.14.4-medium.zip](https://github.com/user-attachments/files/34472427/harbor-v2.14.4-medium.zip)
 
 
 
