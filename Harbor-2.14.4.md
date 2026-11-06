@@ -26,8 +26,6 @@
 
 _Concurrency 500_
 
-### Harbor Performance Testing Report
-
 
 | API | Avg | Min | Med | Max | P(90) | P(95) | Success Rate | Iterations Rate |
 |-----|-----|-----|-----|-----|-------|-------|--------------|-----------------|
@@ -58,8 +56,6 @@ _Concurrency 500_
 ## Medium Size
 
 _Concurrency 500_
-
-### Harbor Performance Testing Report
 
 
 | API | Avg | Min | Med | Max | P(90) | P(95) | Success Rate | Iterations Rate |
