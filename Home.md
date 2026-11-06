@@ -18,6 +18,8 @@
 
 [Harbor 2.13.0](https://github.com/goharbor/perf/wiki/Harbor-2.13.0)
 
+[Harbor 2.14.4](https://github.com/goharbor/perf/wiki/Harbor-2.14.4)
+
 
 # Observability
 
